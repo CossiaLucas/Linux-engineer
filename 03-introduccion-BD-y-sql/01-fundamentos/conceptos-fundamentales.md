@@ -122,3 +122,32 @@ Disponible BOOLEAN DEFAULT false
 | `OR`  | Se debe cumplir al menos una de las condiciones especificadas. |
 | `NOT` | No debe cumplir las condiciones especificadas. |
 
+## Funciones de texto
+
+| `Funcion` | `Descripción` |
+|---|---|
+| `CONCAT` | Esta función permite **concatenar** cadenas de caracteres. |
+| `UPPER` | Esta función convierte a **mayúsculas** el valor de un campo. |
+| `LOWER` | Esta función convierte a **minúsculas** el valor de un campo. |
+| `LEFT` | Esta función permite obtener los primeros caracteres de una cadena. |
+| `RIGHT` | Esta función permite obtener los últimos caracteres de una cadena. |
+| `CHAR_LENGTH` | Esta función permite **contabilizar** la cantidad de caracteres que contiene una cadena, e incluye los espacios en blanco. |
+| `LOCATE` | Esta función devuelve la primera posición en la que aparece una cadena. |
+| `LTRIM` | Esta función permite quitar los espacios en blanco iniciales de una cadena. |
+| `RTRIM` | Esta función permite quitar los espacios en blanco finales de una cadena.  |
+| `TRIM` | Esta función permite quitar los espacios en blanco, tanto iniciales como finales, de una cadena |
+| `REPLACE` | Esta función permite buscar y reemplazar una cadena de caracteres por otra. |
+| `SUBSTRING` | Esta función permite extraer, a partir de una determinada posición, una determinada cantidad de caracteres. |
+
+## Funciones de fechas
+
+| `Funcion` | `Descripción` |
+|---|---|
+| `YEAR` | Esta función permite obtener el año de un campo de tipo fecha. |
+| `MONTH` | Esta función permite obtener el mes de un campo de tipo fecha. |
+| `DAY` | Esta función permite obtener el día de un campo de tipo fecha. |
+| `HOUR` | Esta función permite obtener la hora de un campo de tipo fecha/hora (DATETIME). |
+| `CURDATE` | Esta función devuelve la fecha actual. |
+| `CURTIME` | Esta función devuelve la hora actual. |
+| `TIMESTAMPDIFF` | Esta función permite calcular la cantidad de meses o años transcurridos entre 2 fechas. |
+| `DATEDIFF` | Esta función permite calcular la cantidad de días transcurridos entre 2 fechas. |
